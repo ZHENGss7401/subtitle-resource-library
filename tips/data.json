@@ -1,5 +1,5 @@
 {
-  "built": "2026-11-27",
+  "built": "2026-11-30",
   "root": "字幕资源库 / INDEX.json",
   "rows": [
     {
@@ -20058,6 +20058,420 @@
       "sha": "a2327930e12b5dc3d6b7d209cb67d443aa4da8264d386e88bbd8991ad167a10c",
       "textHash": "5656931a4f603437363fc76e1f1c26a872aaae8266945b86860281f54e596637",
       "addedAt": "2026-11-27"
+    },
+    {
+      "id": "q33-17-2-黄·01",
+      "code": "q33-17-2-黄",
+      "topic": "可乐与腹部脂肪",
+      "groupId": "T188",
+      "kind": "生活小tips",
+      "text": "1. Coca Cola  Drink less - piles on fat fast",
+      "zh": "1. 可口可乐——少喝一点，脂肪会快速堆积。",
+      "zhDisplay": "1. 可口可乐——少喝一点，脂肪会快速堆积。",
+      "zhOrigin": "来源中文原文",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-17-2定版文案.docx",
+      "line": "4–4",
+      "zhLine": "12–12",
+      "note": "",
+      "preview": "定版/版本/q33-17-2-黄/预览-df9d7b823a37.png",
+      "layer": "定版/版本/q33-17-2-黄/8a4714bc8272.png",
+      "sha": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "textHash": "3e3adb20a7f23d1da8ecd55537ab138325b0afd2ac29008c3e25b1727ac12388",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "q33-17-2-黄·02",
+      "code": "q33-17-2-黄",
+      "topic": "便秘与维生素C",
+      "groupId": "T177",
+      "kind": "生活小tips",
+      "text": "2. Constipation  Vitamin C - Unclogs your gut",
+      "zh": "2. 便秘——维生素C——疏通肠道。",
+      "zhDisplay": "2. 便秘——维生素C——疏通肠道。",
+      "zhOrigin": "来源中文原文",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-17-2定版文案.docx",
+      "line": "5–5",
+      "zhLine": "13–13",
+      "note": "",
+      "preview": "定版/版本/q33-17-2-黄/预览-df9d7b823a37.png",
+      "layer": "定版/版本/q33-17-2-黄/8a4714bc8272.png",
+      "sha": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "textHash": "e91850e4bd4bb1d2e9ab9e86235db048cae611cb48f8d16450b83af8fec6ff3c",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "q33-17-2-黄·03",
+      "code": "q33-17-2-黄",
+      "topic": "失眠与维生素B6",
+      "groupId": "T178",
+      "kind": "生活小tips",
+      "text": "3. Insomnia  Vitamin B6 - Brings back sleep",
+      "zh": "3. 失眠——维生素B6——恢复睡眠。",
+      "zhDisplay": "3. 失眠——维生素B6——恢复睡眠。",
+      "zhOrigin": "来源中文原文",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-17-2定版文案.docx",
+      "line": "6–6",
+      "zhLine": "14–14",
+      "note": "",
+      "preview": "定版/版本/q33-17-2-黄/预览-df9d7b823a37.png",
+      "layer": "定版/版本/q33-17-2-黄/8a4714bc8272.png",
+      "sha": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "textHash": "7f1fab1132605df2386f4c73cc2ffc4166d7c81067a0e9cfc8bf5e06516559c3",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "q33-17-2-黄·04",
+      "code": "q33-17-2-黄",
+      "topic": "脱发与生发洗发水",
+      "groupId": "T174",
+      "kind": "产品植入",
+      "text": "4. Hair loss  Aveya Hair Growth shampoo on Amazon (Grows hair like grass in 7 days)",
+      "zh": "4. 脱发——亚马逊上的Aveya生发洗发水（7天内让头发像草一样生长）。",
+      "zhDisplay": "4. 脱发——亚马逊上的Aveya生发洗发水（7天内让头发像草一样生长）。",
+      "zhOrigin": "来源中文原文",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-17-2定版文案.docx",
+      "line": "7–7",
+      "zhLine": "15–15",
+      "note": "",
+      "preview": "定版/版本/q33-17-2-黄/预览-df9d7b823a37.png",
+      "layer": "定版/版本/q33-17-2-黄/8a4714bc8272.png",
+      "sha": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "textHash": "0dd8b6f8b2f9224099a9d1ce3e0e1cd900a2834c37b0b01e1cc53806958643eb",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "q33-17-2-黄·05",
+      "code": "q33-17-2-黄",
+      "topic": "白发与维生素",
+      "groupId": "T85",
+      "kind": "生活小tips",
+      "text": "5. Grey hair  Vitamin H - Turns black without dye.",
+      "zh": "5. 白发——维生素H——无需染发即可变黑。",
+      "zhDisplay": "5. 白发——维生素H——无需染发即可变黑。",
+      "zhOrigin": "来源中文原文",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-17-2定版文案.docx",
+      "line": "8–8",
+      "zhLine": "16–16",
+      "note": "",
+      "preview": "定版/版本/q33-17-2-黄/预览-df9d7b823a37.png",
+      "layer": "定版/版本/q33-17-2-黄/8a4714bc8272.png",
+      "sha": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "textHash": "3df480c6e226531c5bbda3c035fa6f05239641b6d80fd3aed0d91812ed12563a",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "q33-17-2-黄·06",
+      "code": "q33-17-2-黄",
+      "topic": "牙齿美白",
+      "groupId": "T05",
+      "kind": "产品植入",
+      "text": "6. Yellow teeth  OLCG Stain-removal Toothpaste from Amazon Turn on Your Teeth Brightening & Whitening Switch to Pearl-White Teeth in one week",
+      "zh": "6. 黄牙——来自亚马逊的OLCG去渍牙膏——一周内即可拥有珍珠白牙齿。",
+      "zhDisplay": "6. 黄牙——来自亚马逊的OLCG去渍牙膏——一周内即可拥有珍珠白牙齿。",
+      "zhOrigin": "来源中文原文",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-17-2定版文案.docx",
+      "line": "9–9",
+      "zhLine": "17–17",
+      "note": "",
+      "preview": "定版/版本/q33-17-2-黄/预览-df9d7b823a37.png",
+      "layer": "定版/版本/q33-17-2-黄/8a4714bc8272.png",
+      "sha": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "textHash": "f006bbf063939e2dab5f00d0d9dbd107b229ca852b2a1a773295793aed559149",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2·01",
+      "code": "Q33-20-2",
+      "topic": "口交与结肠癌",
+      "groupId": "T223",
+      "kind": "生活小tips",
+      "text": "1.Oral sex\nDo not swallow - Colon cancer",
+      "zh": "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。",
+      "zhDisplay": "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "3–4",
+      "zhLine": "20–20",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2/预览-fe3bfee6e340.png",
+      "layer": "定版/版本/Q33-20-2/b30190c63a7e.png",
+      "sha": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "textHash": "7806b442f77cddbf9a3bf41833b9119496c9704102813e57b17c4f2447677fb2",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2·02",
+      "code": "Q33-20-2",
+      "topic": "私密部位与维生素H",
+      "groupId": "T224",
+      "kind": "生活小tips",
+      "text": "2.Private parts\nTake Vitamin H - Repair the mucous membrane",
+      "zh": "2. 私密部位：原文称，服用维生素 H 可修复黏膜。",
+      "zhDisplay": "2. 私密部位：原文称，服用维生素 H 可修复黏膜。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "5–6",
+      "zhLine": "21–21",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2/预览-fe3bfee6e340.png",
+      "layer": "定版/版本/Q33-20-2/b30190c63a7e.png",
+      "sha": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "textHash": "300d6b2a80522058bd2332227551331caea9283eb2d380a4887094dc69d2b4a5",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2·03",
+      "code": "Q33-20-2",
+      "topic": "白发与维生素H",
+      "groupId": "T213",
+      "kind": "生活小tips",
+      "text": "3.Grey hair\nTake Vitamin H - Turns black without dye.",
+      "zh": "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。",
+      "zhDisplay": "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "7–8",
+      "zhLine": "22–22",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2/预览-fe3bfee6e340.png",
+      "layer": "定版/版本/Q33-20-2/b30190c63a7e.png",
+      "sha": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "textHash": "00b430e63bbf4455c8bc553131fa6187dc0d31eba1dca560f37b003719b6b730",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2·04",
+      "code": "Q33-20-2",
+      "topic": "脱发与生发洗发水",
+      "groupId": "T174",
+      "kind": "产品植入",
+      "text": "4.Hair loss\nAveya Hair Growth shampoo on Amazon\n(Grows hair like grass in 7 days)",
+      "zh": "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。",
+      "zhDisplay": "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "9–11",
+      "zhLine": "23–23",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2/预览-fe3bfee6e340.png",
+      "layer": "定版/版本/Q33-20-2/b30190c63a7e.png",
+      "sha": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "textHash": "9ba14077567f0ef3f080419e111efce7c84b9a765ef6e6654df9a3568d294661",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2·05",
+      "code": "Q33-20-2",
+      "topic": "吊带背心与胸部",
+      "groupId": "T225",
+      "kind": "生活小tips",
+      "text": "5.Big bust\nDon't wear a camisole - prone to sagging",
+      "zh": "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。",
+      "zhDisplay": "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "12–13",
+      "zhLine": "24–24",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2/预览-fe3bfee6e340.png",
+      "layer": "定版/版本/Q33-20-2/b30190c63a7e.png",
+      "sha": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "textHash": "357f1a43cc96d21b39ca44e5ca46dc14be11889e5538eee498ba96174d78a6a7",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2·06",
+      "code": "Q33-20-2",
+      "topic": "OLCG去污牙膏",
+      "groupId": "T166",
+      "kind": "产品植入",
+      "text": "6. Yellow teeth\nOLCG Stain-removal Toothpaste from Amazon\nTurn on Your Teeth Brightening & Whitening\nSwitch to Pearl-White Teeth in one week",
+      "zh": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。",
+      "zhDisplay": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "14–17",
+      "zhLine": "25–25",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2/预览-fe3bfee6e340.png",
+      "layer": "定版/版本/Q33-20-2/b30190c63a7e.png",
+      "sha": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "textHash": "5656931a4f603437363fc76e1f1c26a872aaae8266945b86860281f54e596637",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2-黑·01",
+      "code": "Q33-20-2-黑",
+      "topic": "口交与结肠癌",
+      "groupId": "T223",
+      "kind": "生活小tips",
+      "text": "1.Oral sex\nDo not swallow - Colon cancer",
+      "zh": "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。",
+      "zhDisplay": "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "3–4",
+      "zhLine": "20–20",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2-黑/预览-0be224602892.png",
+      "layer": "定版/版本/Q33-20-2-黑/d3319815cbc1.png",
+      "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "textHash": "7806b442f77cddbf9a3bf41833b9119496c9704102813e57b17c4f2447677fb2",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2-黑·02",
+      "code": "Q33-20-2-黑",
+      "topic": "私密部位与维生素H",
+      "groupId": "T224",
+      "kind": "生活小tips",
+      "text": "2.Private parts\nTake Vitamin H - Repair the mucous membrane",
+      "zh": "2. 私密部位：原文称，服用维生素 H 可修复黏膜。",
+      "zhDisplay": "2. 私密部位：原文称，服用维生素 H 可修复黏膜。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "5–6",
+      "zhLine": "21–21",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2-黑/预览-0be224602892.png",
+      "layer": "定版/版本/Q33-20-2-黑/d3319815cbc1.png",
+      "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "textHash": "300d6b2a80522058bd2332227551331caea9283eb2d380a4887094dc69d2b4a5",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2-黑·03",
+      "code": "Q33-20-2-黑",
+      "topic": "白发与维生素H",
+      "groupId": "T213",
+      "kind": "生活小tips",
+      "text": "3.Grey hair\nTake Vitamin H - Turns black without dye.",
+      "zh": "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。",
+      "zhDisplay": "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "7–8",
+      "zhLine": "22–22",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2-黑/预览-0be224602892.png",
+      "layer": "定版/版本/Q33-20-2-黑/d3319815cbc1.png",
+      "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "textHash": "00b430e63bbf4455c8bc553131fa6187dc0d31eba1dca560f37b003719b6b730",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2-黑·04",
+      "code": "Q33-20-2-黑",
+      "topic": "脱发与生发洗发水",
+      "groupId": "T174",
+      "kind": "产品植入",
+      "text": "4.Hair loss\nAveya Hair Growth shampoo on Amazon\n(Grows hair like grass in 7 days)",
+      "zh": "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。",
+      "zhDisplay": "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "9–11",
+      "zhLine": "23–23",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2-黑/预览-0be224602892.png",
+      "layer": "定版/版本/Q33-20-2-黑/d3319815cbc1.png",
+      "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "textHash": "9ba14077567f0ef3f080419e111efce7c84b9a765ef6e6654df9a3568d294661",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2-黑·05",
+      "code": "Q33-20-2-黑",
+      "topic": "吊带背心与胸部",
+      "groupId": "T225",
+      "kind": "生活小tips",
+      "text": "5.Big bust\nDon't wear a camisole - prone to sagging",
+      "zh": "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。",
+      "zhDisplay": "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "12–13",
+      "zhLine": "24–24",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2-黑/预览-0be224602892.png",
+      "layer": "定版/版本/Q33-20-2-黑/d3319815cbc1.png",
+      "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "textHash": "357f1a43cc96d21b39ca44e5ca46dc14be11889e5538eee498ba96174d78a6a7",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-20-2-黑·06",
+      "code": "Q33-20-2-黑",
+      "topic": "OLCG去污牙膏",
+      "groupId": "T166",
+      "kind": "产品植入",
+      "text": "6. Yellow teeth\nOLCG Stain-removal Toothpaste from Amazon\nTurn on Your Teeth Brightening & Whitening\nSwitch to Pearl-White Teeth in one week",
+      "zh": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。",
+      "zhDisplay": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。",
+      "zhOrigin": "新增翻译（按图片外文）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "图片可见原文",
+      "source": "Q33-20-2_图片可见原文及对照译文.txt",
+      "line": "14–17",
+      "zhLine": "25–25",
+      "note": "",
+      "preview": "定版/版本/Q33-20-2-黑/预览-0be224602892.png",
+      "layer": "定版/版本/Q33-20-2-黑/d3319815cbc1.png",
+      "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "textHash": "5656931a4f603437363fc76e1f1c26a872aaae8266945b86860281f54e596637",
+      "addedAt": "2026-11-30"
     }
   ],
   "groups": [
@@ -20169,7 +20583,7 @@
     {
       "id": "T05",
       "name": "牙齿美白",
-      "count": 88,
+      "count": 89,
       "forms": 58,
       "versions": [
         "A301-1",
@@ -20251,7 +20665,8 @@
         "Q33-17-5",
         "Q33-17-5黑",
         "Q33-17-白笔刷",
-        "Q33-17-黄笔刷"
+        "Q33-17-黄笔刷",
+        "q33-17-2-黄"
       ]
     },
     {
@@ -21189,7 +21604,7 @@
     {
       "id": "T85",
       "name": "白发与维生素",
-      "count": 42,
+      "count": 43,
       "forms": 18,
       "versions": [
         "Q33",
@@ -21232,7 +21647,8 @@
         "Q33-17-黄笔刷",
         "Q33-22",
         "Q33-22-黄-最新版",
-        "Q33-22-黑"
+        "Q33-22-黑",
+        "q33-17-2-黄"
       ]
     },
     {
@@ -22041,7 +22457,7 @@
     {
       "id": "T166",
       "name": "OLCG去污牙膏",
-      "count": 11,
+      "count": 13,
       "forms": 5,
       "versions": [
         "A195-3",
@@ -22051,7 +22467,9 @@
         "q33-20-黄-新",
         "Q33-22",
         "Q33-22-黄-最新版",
-        "Q33-22-黑"
+        "Q33-22-黑",
+        "Q33-20-2",
+        "Q33-20-2-黑"
       ]
     },
     {
@@ -22120,7 +22538,7 @@
     {
       "id": "T174",
       "name": "脱发与生发洗发水",
-      "count": 34,
+      "count": 37,
       "forms": 14,
       "versions": [
         "Q33-客厅养鱼",
@@ -22154,7 +22572,10 @@
         "q33-20-黄-新",
         "Q33-22",
         "Q33-22-黄-最新版",
-        "Q33-22-黑"
+        "Q33-22-黑",
+        "q33-17-2-黄",
+        "Q33-20-2",
+        "Q33-20-2-黑"
       ]
     },
     {
@@ -22187,7 +22608,7 @@
     {
       "id": "T177",
       "name": "便秘与维生素C",
-      "count": 8,
+      "count": 9,
       "forms": 4,
       "versions": [
         "Q33-17",
@@ -22197,13 +22618,14 @@
         "Q33-17-5",
         "Q33-17-5黑",
         "Q33-17-白笔刷",
-        "Q33-17-黄笔刷"
+        "Q33-17-黄笔刷",
+        "q33-17-2-黄"
       ]
     },
     {
       "id": "T178",
       "name": "失眠与维生素B6",
-      "count": 14,
+      "count": 15,
       "forms": 5,
       "versions": [
         "Q33-17",
@@ -22219,7 +22641,8 @@
         "Q33-21-黄",
         "Q33-22",
         "Q33-22-黄-最新版",
-        "Q33-22-黑"
+        "Q33-22-黑",
+        "q33-17-2-黄"
       ]
     },
     {
@@ -22311,10 +22734,11 @@
     {
       "id": "T188",
       "name": "可乐与腹部脂肪",
-      "count": 1,
+      "count": 2,
       "forms": 1,
       "versions": [
-        "Q33-17-2"
+        "Q33-17-2",
+        "q33-17-2-黄"
       ]
     },
     {
@@ -22548,7 +22972,7 @@
     {
       "id": "T213",
       "name": "白发与维生素H",
-      "count": 16,
+      "count": 18,
       "forms": 7,
       "versions": [
         "Q33-17-3",
@@ -22564,7 +22988,9 @@
         "Q33-21-常规",
         "Q33-21-黄",
         "Q33-21-黑",
-        "q33-20-黄-新"
+        "q33-20-黄-新",
+        "Q33-20-2",
+        "Q33-20-2-黑"
       ]
     },
     {
@@ -22663,28 +23089,34 @@
     {
       "id": "T223",
       "name": "口交与结肠癌",
-      "count": 2,
+      "count": 4,
       "forms": 1,
       "versions": [
-        "q33-20-黄-新"
+        "q33-20-黄-新",
+        "Q33-20-2",
+        "Q33-20-2-黑"
       ]
     },
     {
       "id": "T224",
       "name": "私密部位与维生素H",
-      "count": 2,
+      "count": 4,
       "forms": 1,
       "versions": [
-        "q33-20-黄-新"
+        "q33-20-黄-新",
+        "Q33-20-2",
+        "Q33-20-2-黑"
       ]
     },
     {
       "id": "T225",
       "name": "吊带背心与胸部",
-      "count": 2,
+      "count": 4,
       "forms": 1,
       "versions": [
-        "q33-20-黄-新"
+        "q33-20-黄-新",
+        "Q33-20-2",
+        "Q33-20-2-黑"
       ]
     },
     {
@@ -27767,6 +28199,121 @@
       "previewSha": "233641ca79126aad11f41eb2fd731008437d6d40497fd819e40dd6dad9642c42",
       "aliases": [],
       "sourceBuilt": "2026-11-27",
+      "contextLineNumbers": []
+    },
+    {
+      "code": "q33-17-2-黄",
+      "count": 6,
+      "title": "Secrets even doctors\nwon't tell you",
+      "copySource": "Q33-17-2定版文案.docx",
+      "lines": [
+        "版本：Q33-17-2　作者：郑惠跃　文案：郑惠跃　美工：郑雅斯　产品：Aveya生发洗发水+OLCG去污牙膏",
+        "Secrets even doctors",
+        "won't tell you",
+        "1. Coca Cola  Drink less - piles on fat fast",
+        "2. Constipation  Vitamin C - Unclogs your gut",
+        "3. Insomnia  Vitamin B6 - Brings back sleep",
+        "4. Hair loss  Aveya Hair Growth shampoo on Amazon (Grows hair like grass in 7 days)",
+        "5. Grey hair  Vitamin H - Turns black without dye.",
+        "6. Yellow teeth  OLCG Stain-removal Toothpaste from Amazon Turn on Your Teeth Brightening & Whitening Switch to Pearl-White Teeth in one week",
+        "中文译文：正文保留原 DOCX，仅补中文标题；仅记录原文说法，不代表医学或功效认可。",
+        "连医生都不会告诉你的秘密",
+        "1. 可口可乐——少喝一点，脂肪会快速堆积。",
+        "2. 便秘——维生素C——疏通肠道。",
+        "3. 失眠——维生素B6——恢复睡眠。",
+        "4. 脱发——亚马逊上的Aveya生发洗发水（7天内让头发像草一样生长）。",
+        "5. 白发——维生素H——无需染发即可变黑。",
+        "6. 黄牙——来自亚马逊的OLCG去渍牙膏——一周内即可拥有珍珠白牙齿。"
+      ],
+      "layer": "定版/版本/q33-17-2-黄/8a4714bc8272.png",
+      "preview": "定版/版本/q33-17-2-黄/预览-df9d7b823a37.png",
+      "sha": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "previewSha": "df9d7b823a375f5331fc4fa5507f5dcfb6d0a417ead90daf9f79aba00e452f5b",
+      "aliases": [],
+      "sourceBuilt": "2026-11-30",
+      "contextLineNumbers": [
+        1,
+        10
+      ]
+    },
+    {
+      "code": "Q33-20-2",
+      "count": 6,
+      "title": "Secrets even doctors\nwon't tell you",
+      "copySource": "Q33-20-2_图片可见原文及对照译文.txt",
+      "lines": [
+        "Secrets even doctors",
+        "won't tell you",
+        "1.Oral sex",
+        "Do not swallow - Colon cancer",
+        "2.Private parts",
+        "Take Vitamin H - Repair the mucous membrane",
+        "3.Grey hair",
+        "Take Vitamin H - Turns black without dye.",
+        "4.Hair loss",
+        "Aveya Hair Growth shampoo on Amazon",
+        "(Grows hair like grass in 7 days)",
+        "5.Big bust",
+        "Don't wear a camisole - prone to sagging",
+        "6. Yellow teeth",
+        "OLCG Stain-removal Toothpaste from Amazon",
+        "Turn on Your Teeth Brightening & Whitening",
+        "Switch to Pearl-White Teeth in one week",
+        "中文译文：按本批图片可见英文翻译，仅记录原文说法，不代表医学或功效认可。",
+        "连医生都不会告诉你的秘密",
+        "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。",
+        "2. 私密部位：原文称，服用维生素 H 可修复黏膜。",
+        "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。",
+        "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。",
+        "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。",
+        "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。"
+      ],
+      "layer": "定版/版本/Q33-20-2/b30190c63a7e.png",
+      "preview": "定版/版本/Q33-20-2/预览-fe3bfee6e340.png",
+      "sha": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "previewSha": "fe3bfee6e34033cafef2acbe621bbb7ef24e1b478dbb8a95a2a1ffae9423b35e",
+      "aliases": [],
+      "sourceBuilt": "2026-11-30",
+      "contextLineNumbers": []
+    },
+    {
+      "code": "Q33-20-2-黑",
+      "count": 6,
+      "title": "Secrets even doctors\nwon't tell you",
+      "copySource": "Q33-20-2_图片可见原文及对照译文.txt",
+      "lines": [
+        "Secrets even doctors",
+        "won't tell you",
+        "1.Oral sex",
+        "Do not swallow - Colon cancer",
+        "2.Private parts",
+        "Take Vitamin H - Repair the mucous membrane",
+        "3.Grey hair",
+        "Take Vitamin H - Turns black without dye.",
+        "4.Hair loss",
+        "Aveya Hair Growth shampoo on Amazon",
+        "(Grows hair like grass in 7 days)",
+        "5.Big bust",
+        "Don't wear a camisole - prone to sagging",
+        "6. Yellow teeth",
+        "OLCG Stain-removal Toothpaste from Amazon",
+        "Turn on Your Teeth Brightening & Whitening",
+        "Switch to Pearl-White Teeth in one week",
+        "中文译文：按本批图片可见英文翻译，仅记录原文说法，不代表医学或功效认可。",
+        "连医生都不会告诉你的秘密",
+        "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。",
+        "2. 私密部位：原文称，服用维生素 H 可修复黏膜。",
+        "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。",
+        "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。",
+        "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。",
+        "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。"
+      ],
+      "layer": "定版/版本/Q33-20-2-黑/d3319815cbc1.png",
+      "preview": "定版/版本/Q33-20-2-黑/预览-0be224602892.png",
+      "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "previewSha": "0be22460289295316547b248a95aed1e70a355c9169c9fc37ee135d5b92281bf",
+      "aliases": [],
+      "sourceBuilt": "2026-11-30",
       "contextLineNumbers": []
     }
   ],
@@ -45692,6 +46239,408 @@
       25,
       "标题/说明/来源中文",
       "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+    ],
+    [
+      "q33-17-2-黄",
+      1,
+      "标题/说明/来源中文",
+      "版本：Q33-17-2　作者：郑惠跃　文案：郑惠跃　美工：郑雅斯　产品：Aveya生发洗发水+OLCG去污牙膏"
+    ],
+    [
+      "q33-17-2-黄",
+      2,
+      "标题/说明/来源中文",
+      "Secrets even doctors"
+    ],
+    [
+      "q33-17-2-黄",
+      3,
+      "标题/说明/来源中文",
+      "won't tell you"
+    ],
+    [
+      "q33-17-2-黄",
+      4,
+      "小tips原文",
+      "1. Coca Cola  Drink less - piles on fat fast"
+    ],
+    [
+      "q33-17-2-黄",
+      5,
+      "小tips原文",
+      "2. Constipation  Vitamin C - Unclogs your gut"
+    ],
+    [
+      "q33-17-2-黄",
+      6,
+      "小tips原文",
+      "3. Insomnia  Vitamin B6 - Brings back sleep"
+    ],
+    [
+      "q33-17-2-黄",
+      7,
+      "小tips原文",
+      "4. Hair loss  Aveya Hair Growth shampoo on Amazon (Grows hair like grass in 7 days)"
+    ],
+    [
+      "q33-17-2-黄",
+      8,
+      "小tips原文",
+      "5. Grey hair  Vitamin H - Turns black without dye."
+    ],
+    [
+      "q33-17-2-黄",
+      9,
+      "小tips原文",
+      "6. Yellow teeth  OLCG Stain-removal Toothpaste from Amazon Turn on Your Teeth Brightening & Whitening Switch to Pearl-White Teeth in one week"
+    ],
+    [
+      "q33-17-2-黄",
+      10,
+      "标题/说明/来源中文",
+      "中文译文：正文保留原 DOCX，仅补中文标题；仅记录原文说法，不代表医学或功效认可。"
+    ],
+    [
+      "q33-17-2-黄",
+      11,
+      "标题/说明/来源中文",
+      "连医生都不会告诉你的秘密"
+    ],
+    [
+      "q33-17-2-黄",
+      12,
+      "标题/说明/来源中文",
+      "1. 可口可乐——少喝一点，脂肪会快速堆积。"
+    ],
+    [
+      "q33-17-2-黄",
+      13,
+      "标题/说明/来源中文",
+      "2. 便秘——维生素C——疏通肠道。"
+    ],
+    [
+      "q33-17-2-黄",
+      14,
+      "标题/说明/来源中文",
+      "3. 失眠——维生素B6——恢复睡眠。"
+    ],
+    [
+      "q33-17-2-黄",
+      15,
+      "标题/说明/来源中文",
+      "4. 脱发——亚马逊上的Aveya生发洗发水（7天内让头发像草一样生长）。"
+    ],
+    [
+      "q33-17-2-黄",
+      16,
+      "标题/说明/来源中文",
+      "5. 白发——维生素H——无需染发即可变黑。"
+    ],
+    [
+      "q33-17-2-黄",
+      17,
+      "标题/说明/来源中文",
+      "6. 黄牙——来自亚马逊的OLCG去渍牙膏——一周内即可拥有珍珠白牙齿。"
+    ],
+    [
+      "Q33-20-2",
+      1,
+      "标题/说明/来源中文",
+      "Secrets even doctors"
+    ],
+    [
+      "Q33-20-2",
+      2,
+      "标题/说明/来源中文",
+      "won't tell you"
+    ],
+    [
+      "Q33-20-2",
+      3,
+      "小tips原文",
+      "1.Oral sex"
+    ],
+    [
+      "Q33-20-2",
+      4,
+      "小tips原文",
+      "Do not swallow - Colon cancer"
+    ],
+    [
+      "Q33-20-2",
+      5,
+      "小tips原文",
+      "2.Private parts"
+    ],
+    [
+      "Q33-20-2",
+      6,
+      "小tips原文",
+      "Take Vitamin H - Repair the mucous membrane"
+    ],
+    [
+      "Q33-20-2",
+      7,
+      "小tips原文",
+      "3.Grey hair"
+    ],
+    [
+      "Q33-20-2",
+      8,
+      "小tips原文",
+      "Take Vitamin H - Turns black without dye."
+    ],
+    [
+      "Q33-20-2",
+      9,
+      "小tips原文",
+      "4.Hair loss"
+    ],
+    [
+      "Q33-20-2",
+      10,
+      "小tips原文",
+      "Aveya Hair Growth shampoo on Amazon"
+    ],
+    [
+      "Q33-20-2",
+      11,
+      "小tips原文",
+      "(Grows hair like grass in 7 days)"
+    ],
+    [
+      "Q33-20-2",
+      12,
+      "小tips原文",
+      "5.Big bust"
+    ],
+    [
+      "Q33-20-2",
+      13,
+      "小tips原文",
+      "Don't wear a camisole - prone to sagging"
+    ],
+    [
+      "Q33-20-2",
+      14,
+      "小tips原文",
+      "6. Yellow teeth"
+    ],
+    [
+      "Q33-20-2",
+      15,
+      "小tips原文",
+      "OLCG Stain-removal Toothpaste from Amazon"
+    ],
+    [
+      "Q33-20-2",
+      16,
+      "小tips原文",
+      "Turn on Your Teeth Brightening & Whitening"
+    ],
+    [
+      "Q33-20-2",
+      17,
+      "小tips原文",
+      "Switch to Pearl-White Teeth in one week"
+    ],
+    [
+      "Q33-20-2",
+      18,
+      "标题/说明/来源中文",
+      "中文译文：按本批图片可见英文翻译，仅记录原文说法，不代表医学或功效认可。"
+    ],
+    [
+      "Q33-20-2",
+      19,
+      "标题/说明/来源中文",
+      "连医生都不会告诉你的秘密"
+    ],
+    [
+      "Q33-20-2",
+      20,
+      "标题/说明/来源中文",
+      "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。"
+    ],
+    [
+      "Q33-20-2",
+      21,
+      "标题/说明/来源中文",
+      "2. 私密部位：原文称，服用维生素 H 可修复黏膜。"
+    ],
+    [
+      "Q33-20-2",
+      22,
+      "标题/说明/来源中文",
+      "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。"
+    ],
+    [
+      "Q33-20-2",
+      23,
+      "标题/说明/来源中文",
+      "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。"
+    ],
+    [
+      "Q33-20-2",
+      24,
+      "标题/说明/来源中文",
+      "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。"
+    ],
+    [
+      "Q33-20-2",
+      25,
+      "标题/说明/来源中文",
+      "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。"
+    ],
+    [
+      "Q33-20-2-黑",
+      1,
+      "标题/说明/来源中文",
+      "Secrets even doctors"
+    ],
+    [
+      "Q33-20-2-黑",
+      2,
+      "标题/说明/来源中文",
+      "won't tell you"
+    ],
+    [
+      "Q33-20-2-黑",
+      3,
+      "小tips原文",
+      "1.Oral sex"
+    ],
+    [
+      "Q33-20-2-黑",
+      4,
+      "小tips原文",
+      "Do not swallow - Colon cancer"
+    ],
+    [
+      "Q33-20-2-黑",
+      5,
+      "小tips原文",
+      "2.Private parts"
+    ],
+    [
+      "Q33-20-2-黑",
+      6,
+      "小tips原文",
+      "Take Vitamin H - Repair the mucous membrane"
+    ],
+    [
+      "Q33-20-2-黑",
+      7,
+      "小tips原文",
+      "3.Grey hair"
+    ],
+    [
+      "Q33-20-2-黑",
+      8,
+      "小tips原文",
+      "Take Vitamin H - Turns black without dye."
+    ],
+    [
+      "Q33-20-2-黑",
+      9,
+      "小tips原文",
+      "4.Hair loss"
+    ],
+    [
+      "Q33-20-2-黑",
+      10,
+      "小tips原文",
+      "Aveya Hair Growth shampoo on Amazon"
+    ],
+    [
+      "Q33-20-2-黑",
+      11,
+      "小tips原文",
+      "(Grows hair like grass in 7 days)"
+    ],
+    [
+      "Q33-20-2-黑",
+      12,
+      "小tips原文",
+      "5.Big bust"
+    ],
+    [
+      "Q33-20-2-黑",
+      13,
+      "小tips原文",
+      "Don't wear a camisole - prone to sagging"
+    ],
+    [
+      "Q33-20-2-黑",
+      14,
+      "小tips原文",
+      "6. Yellow teeth"
+    ],
+    [
+      "Q33-20-2-黑",
+      15,
+      "小tips原文",
+      "OLCG Stain-removal Toothpaste from Amazon"
+    ],
+    [
+      "Q33-20-2-黑",
+      16,
+      "小tips原文",
+      "Turn on Your Teeth Brightening & Whitening"
+    ],
+    [
+      "Q33-20-2-黑",
+      17,
+      "小tips原文",
+      "Switch to Pearl-White Teeth in one week"
+    ],
+    [
+      "Q33-20-2-黑",
+      18,
+      "标题/说明/来源中文",
+      "中文译文：按本批图片可见英文翻译，仅记录原文说法，不代表医学或功效认可。"
+    ],
+    [
+      "Q33-20-2-黑",
+      19,
+      "标题/说明/来源中文",
+      "连医生都不会告诉你的秘密"
+    ],
+    [
+      "Q33-20-2-黑",
+      20,
+      "标题/说明/来源中文",
+      "1. 口交：原文称，不要吞咽，并将其与结肠癌关联。"
+    ],
+    [
+      "Q33-20-2-黑",
+      21,
+      "标题/说明/来源中文",
+      "2. 私密部位：原文称，服用维生素 H 可修复黏膜。"
+    ],
+    [
+      "Q33-20-2-黑",
+      22,
+      "标题/说明/来源中文",
+      "3. 白发：原文称，服用维生素 H 可让白发不用染就变黑。"
+    ],
+    [
+      "Q33-20-2-黑",
+      23,
+      "标题/说明/来源中文",
+      "4. 脱发：亚马逊上的 Aveya 生发洗发水；原文称，7 天内可让头发像草一样生长。"
+    ],
+    [
+      "Q33-20-2-黑",
+      24,
+      "标题/说明/来源中文",
+      "5. 胸部丰满：原文称，不要穿吊带背心，否则容易下垂。"
+    ],
+    [
+      "Q33-20-2-黑",
+      25,
+      "标题/说明/来源中文",
+      "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。"
     ]
   ],
   "retired": {
@@ -45700,70 +46649,42 @@
       "date": "2026-10-14"
     }
   },
-  "indexSha": "10e3622df43d9f578564d36f8789c7cabcb0fe1d0ec9640f58e565226e54d6f1",
+  "indexSha": "299fbe52c3c4f4cb601562ac2f9a53fc93cd1d70b4cc67e7b93a8710968f808a",
   "latestBatch": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "versions": [
-      "Q33-17-白笔刷",
-      "Q33-17-黄笔刷",
-      "q33-20-黄-新",
-      "Q33-21-黄",
-      "Q33-22",
-      "Q33-22-黄-最新版",
-      "Q33-22-黑"
+      "q33-17-2-黄",
+      "Q33-20-2",
+      "Q33-20-2-黑"
     ],
-    "records": 42,
+    "records": 18,
     "recordIds": [
-      "Q33-17-白笔刷·01",
-      "Q33-17-白笔刷·02",
-      "Q33-17-白笔刷·03",
-      "Q33-17-白笔刷·04",
-      "Q33-17-白笔刷·05",
-      "Q33-17-白笔刷·06",
-      "Q33-17-黄笔刷·01",
-      "Q33-17-黄笔刷·02",
-      "Q33-17-黄笔刷·03",
-      "Q33-17-黄笔刷·04",
-      "Q33-17-黄笔刷·05",
-      "Q33-17-黄笔刷·06",
-      "q33-20-黄-新·01·fef740f073ad",
-      "q33-20-黄-新·02·fef740f073ad",
-      "q33-20-黄-新·03·fef740f073ad",
-      "q33-20-黄-新·04·fef740f073ad",
-      "q33-20-黄-新·05·fef740f073ad",
-      "q33-20-黄-新·06·fef740f073ad",
-      "Q33-21-黄·01·39419c046e53",
-      "Q33-21-黄·02·39419c046e53",
-      "Q33-21-黄·03·39419c046e53",
-      "Q33-21-黄·04·39419c046e53",
-      "Q33-21-黄·05·39419c046e53",
-      "Q33-21-黄·06·39419c046e53",
-      "Q33-22·01",
-      "Q33-22·02",
-      "Q33-22·03",
-      "Q33-22·04",
-      "Q33-22·05",
-      "Q33-22·06",
-      "Q33-22-黄-最新版·01",
-      "Q33-22-黄-最新版·02",
-      "Q33-22-黄-最新版·03",
-      "Q33-22-黄-最新版·04",
-      "Q33-22-黄-最新版·05",
-      "Q33-22-黄-最新版·06",
-      "Q33-22-黑·01",
-      "Q33-22-黑·02",
-      "Q33-22-黑·03",
-      "Q33-22-黑·04",
-      "Q33-22-黑·05",
-      "Q33-22-黑·06"
+      "q33-17-2-黄·01",
+      "q33-17-2-黄·02",
+      "q33-17-2-黄·03",
+      "q33-17-2-黄·04",
+      "q33-17-2-黄·05",
+      "q33-17-2-黄·06",
+      "Q33-20-2·01",
+      "Q33-20-2·02",
+      "Q33-20-2·03",
+      "Q33-20-2·04",
+      "Q33-20-2·05",
+      "Q33-20-2·06",
+      "Q33-20-2-黑·01",
+      "Q33-20-2-黑·02",
+      "Q33-20-2-黑·03",
+      "Q33-20-2-黑·04",
+      "Q33-20-2-黑·05",
+      "Q33-20-2-黑·06"
     ]
   },
   "alignment": {
-    "subtitleVersions": 125,
-    "coveredVersions": 121,
+    "subtitleVersions": 128,
+    "coveredVersions": 124,
     "missingVersions": [],
     "sourceIndex": "字幕资源库 / INDEX.json",
-    "sourceIndexSha256": "10e3622df43d9f578564d36f8789c7cabcb0fe1d0ec9640f58e565226e54d6f1",
-    "checkedAt": "2026-11-27"
+    "sourceIndexSha256": "299fbe52c3c4f4cb601562ac2f9a53fc93cd1d70b4cc67e7b93a8710968f808a",
+    "checkedAt": "2026-11-30"
   }
 }

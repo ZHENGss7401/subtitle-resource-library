@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 90,
+  "revision": 91,
   "records": {
     "A308@93a446801171ee65a9b427c1d727a0101f81faffd3dc9f1c130fa85103171c79": {
       "code": "A308",
@@ -1104,6 +1104,37 @@
       "status": "confirmed",
       "confirmed_at": "2026-11-27T15:32:44+08:00",
       "confirmation_source": "惠跃主人 2026-11-27 15:31 指令：q33-22 今日纯新版，如法炮制，作者郑惠跃"
+    },
+    "q33-17-2-黄@8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5": {
+      "code": "q33-17-2-黄",
+      "sha256": "8a4714bc8272fde7820347fa09d73dd087f025c5440d83cbe90d05bf4074f2a5",
+      "author": "郑惠跃",
+      "copywriter": "郑惠跃",
+      "designer": "郑雅斯",
+      "status": "confirmed",
+      "confirmed_at": "2026-11-28T10:59:17+08:00",
+      "confirmation_source": "惠跃主人 2026-11-28 指令：q33-17-2 今日黄标题新版在字幕夹内未入库，作者郑惠跃；40% 黑标题、黑帽优先、余黄白对半",
+      "source_package": "11.28 Q33俱乐部／Q33-17-2 对应包"
+    },
+    "Q33-20-2@b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a": {
+      "code": "Q33-20-2",
+      "sha256": "b30190c63a7e4c37a89d1e672765a30dc4f1bb016d24d63cbcb0fc5acc282e7a",
+      "author": "郑惠跃",
+      "copywriter": "郑惠跃",
+      "status": "confirmed",
+      "confirmed_at": "2026-11-30T10:47:22+08:00",
+      "confirmation_source": "惠跃主人 2026-11-28 11:45 指令：q33-20 字幕夹内白/黑最新版透明图为本批使用版本，库内旧版不用；作者郑惠跃",
+      "source_package": "11.28 Q33俱乐部／Q33-20 对应包"
+    },
+    "Q33-20-2-黑@d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada": {
+      "code": "Q33-20-2-黑",
+      "sha256": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
+      "author": "郑惠跃",
+      "copywriter": "郑惠跃",
+      "status": "confirmed",
+      "confirmed_at": "2026-11-30T10:47:22+08:00",
+      "confirmation_source": "惠跃主人 2026-11-28 11:45 指令：q33-20 字幕夹内白/黑最新版透明图为本批使用版本，库内旧版不用；作者郑惠跃",
+      "source_package": "11.28 Q33俱乐部／Q33-20 对应包"
     }
   },
   "history": [
