@@ -1,5 +1,5 @@
 {
-  "built": "2026-11-30T10:47:22+08:00",
+  "built": "2026-12-04T12:04:52+08:00",
   "scope": [
     "10.7",
     "10.8",
@@ -8866,6 +8866,256 @@
         "date": "2026-11-30",
         "source": "字幕上传提交日期",
         "sha256": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada"
+      }
+    },
+    "Q33-23": {
+      "code": "Q33-23",
+      "pkg_code": "Q33-23",
+      "aliases": [],
+      "dates": [
+        "12.03"
+      ],
+      "src_packages": [
+        "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.03\\01-q33俱乐部\\Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40"
+      ],
+      "src_file": "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.03\\01-q33俱乐部\\Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40\\字幕夹\\Q33-23-白-2.png",
+      "definitive": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23.png",
+      "definitive_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23.png",
+      "layer_rel": "定版/Q33-23.png",
+      "preview_rel": "定版/Q33-23_成品预览.png",
+      "preview_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23_成品预览.png",
+      "preview_kind": "无字素材＋定版字幕合成预览",
+      "preview_from": "V:/每日新版/6月份/6.6/465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80/素材/2. 半成品包/12.03/01-q33俱乐部/Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40/flow素材/素材-G-bed1-011.mp4",
+      "preview_frame_seconds": 1,
+      "preview_source_note": "本包无字素材与本版字幕合成示意；非实际成品",
+      "sha256": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "preview_sha256": "faed75fb1b55789250d87873c1a3dd0b79d5522d2916dcfde648e041af5c1af4",
+      "size": [
+        1536,
+        2752
+      ],
+      "preview_size": [
+        720,
+        1280
+      ],
+      "basis": "用户授权本次入库上线；原始文件逐字节保留",
+      "confidence": "已证实",
+      "contested": false,
+      "discarded": [],
+      "author": "郑惠跃",
+      "copywriter": "郑惠跃",
+      "author_status": "confirmed",
+      "author_confirmed_at": "2026-12-04T12:04:52+08:00",
+      "author_source": "作者取自 12.03 半成品包名",
+      "copy": {
+        "source": "Q33-23-白-2_原文案.docx",
+        "lines": [
+          "Secrets even doctors",
+          "won't tell you",
+          "1.Bacon",
+          "Eat less - Wrecks your gut fast",
+          "2.Coca-Cola",
+          "Vitamin B2 - Kills morning bad breath instantly",
+          "3.Fine lines",
+          "Take Vitamin A - smooth fine lines faster",
+          "4.Hair loss",
+          "Aveya Hair Growth shampoo on Amazon",
+          "(Grows hair like grass in 7 days)",
+          "5.Grey hair",
+          "Vitamin H - Turns black without dye.",
+          "6.Yellow teeth",
+          "OLCG Stain-removal Toothpaste from Amazon",
+          "Turn on Your Teeth Brightening & Whitening",
+          "Switch to Pearl-White Teeth in one week",
+          "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。",
+          "连医生都不会告诉你的秘密",
+          "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+          "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+          "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+          "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+          "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+          "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+        ],
+        "download_rel": "文案/Q33-23_原文案.docx",
+        "original_download_rel": "文案/Q33-23_原文案.docx",
+        "sha256": "051d4b4651ba6a61a104057bba50fd830a33259e72fd38f9b6ee6cb6cedfeb40"
+      },
+      "copy_rel": "文案/Q33-23_原文案.docx",
+      "updated_at": "2026-12-04T12:04:52+08:00",
+      "title": "Secrets even doctors won't tell you",
+      "products": "Aveya Hair Growth shampoo / OLCG Stain-removal Toothpaste",
+      "display_name": "Q33-23",
+      "variant_label": "常规（白底黑字）",
+      "upload_date": {
+        "date": "2026-12-04",
+        "source": "字幕上传提交日期",
+        "sha256": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671"
+      }
+    },
+    "Q33-23-黑": {
+      "code": "Q33-23-黑",
+      "pkg_code": "Q33-23",
+      "aliases": [],
+      "dates": [
+        "12.03"
+      ],
+      "src_packages": [
+        "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.03\\01-q33俱乐部\\Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40"
+      ],
+      "src_file": "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.03\\01-q33俱乐部\\Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40\\字幕夹\\Q33-23-黑-2.png",
+      "definitive": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-黑.png",
+      "definitive_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-黑.png",
+      "layer_rel": "定版/Q33-23-黑.png",
+      "preview_rel": "定版/Q33-23-黑_成品预览.png",
+      "preview_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-黑_成品预览.png",
+      "preview_kind": "无字素材＋定版字幕合成预览",
+      "preview_from": "V:/每日新版/6月份/6.6/465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80/素材/2. 半成品包/12.03/01-q33俱乐部/Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40/flow素材/素材-G-bed1-011.mp4",
+      "preview_frame_seconds": 1,
+      "preview_source_note": "本包无字素材与本版字幕合成示意；非实际成品",
+      "sha256": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "preview_sha256": "252766de5821bf45523ddf14cdf0d39f95c7a3b2501a2c53c1bc566b1f852f3e",
+      "size": [
+        1536,
+        2752
+      ],
+      "preview_size": [
+        720,
+        1280
+      ],
+      "basis": "用户授权本次入库上线；原始文件逐字节保留",
+      "confidence": "已证实",
+      "contested": false,
+      "discarded": [],
+      "author": "郑惠跃",
+      "copywriter": "郑惠跃",
+      "author_status": "confirmed",
+      "author_confirmed_at": "2026-12-04T12:04:52+08:00",
+      "author_source": "作者取自 12.03 半成品包名",
+      "copy": {
+        "source": "Q33-23-黑-2_原文案.docx",
+        "lines": [
+          "Secrets even doctors",
+          "won't tell you",
+          "1.Bacon",
+          "Eat less - Wrecks your gut fast",
+          "2.Coca-Cola",
+          "Vitamin B2 - Kills morning bad breath instantly",
+          "3.Fine lines",
+          "Take Vitamin A - smooth fine lines faster",
+          "4.Hair loss",
+          "Aveya Hair Growth shampoo on Amazon",
+          "(Grows hair like grass in 7 days)",
+          "5.Grey hair",
+          "Vitamin H - Turns black without dye.",
+          "6.Yellow teeth",
+          "OLCG Stain-removal Toothpaste from Amazon",
+          "Turn on Your Teeth Brightening & Whitening",
+          "Switch to Pearl-White Teeth in one week",
+          "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。",
+          "连医生都不会告诉你的秘密",
+          "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+          "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+          "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+          "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+          "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+          "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+        ],
+        "download_rel": "文案/Q33-23-黑_原文案.docx",
+        "original_download_rel": "文案/Q33-23-黑_原文案.docx",
+        "sha256": "051d4b4651ba6a61a104057bba50fd830a33259e72fd38f9b6ee6cb6cedfeb40"
+      },
+      "copy_rel": "文案/Q33-23-黑_原文案.docx",
+      "updated_at": "2026-12-04T12:04:52+08:00",
+      "title": "Secrets even doctors won't tell you",
+      "products": "Aveya Hair Growth shampoo / OLCG Stain-removal Toothpaste",
+      "variant_label": "黑底白字",
+      "upload_date": {
+        "date": "2026-12-04",
+        "source": "字幕上传提交日期",
+        "sha256": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a"
+      }
+    },
+    "Q33-23-黄": {
+      "code": "Q33-23-黄",
+      "pkg_code": "Q33-23",
+      "aliases": [],
+      "dates": [
+        "12.03"
+      ],
+      "src_packages": [
+        "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.03\\01-q33俱乐部\\Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40"
+      ],
+      "src_file": "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.03\\01-q33俱乐部\\Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40\\字幕夹\\q33-23-黄-3.png",
+      "definitive": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-黄.png",
+      "definitive_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-黄.png",
+      "layer_rel": "定版/Q33-23-黄.png",
+      "preview_rel": "定版/Q33-23-黄_成品预览.png",
+      "preview_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-黄_成品预览.png",
+      "preview_kind": "无字素材＋定版字幕合成预览",
+      "preview_from": "V:/每日新版/6月份/6.6/465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80/素材/2. 半成品包/12.03/01-q33俱乐部/Q33-23-12.03-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-40/flow素材/素材-G-bed1-011.mp4",
+      "preview_frame_seconds": 1,
+      "preview_source_note": "本包无字素材与本版字幕合成示意；非实际成品",
+      "sha256": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "preview_sha256": "1b5a877b3cedc4694b2ec212c92eb44b70b93a9f1f6d4744187084da70fcdab0",
+      "size": [
+        1536,
+        2752
+      ],
+      "preview_size": [
+        720,
+        1280
+      ],
+      "basis": "用户授权本次入库上线；原始文件逐字节保留",
+      "confidence": "已证实",
+      "contested": false,
+      "discarded": [],
+      "author": "郑惠跃",
+      "copywriter": "郑惠跃",
+      "author_status": "confirmed",
+      "author_confirmed_at": "2026-12-04T12:04:52+08:00",
+      "author_source": "作者取自 12.03 半成品包名",
+      "copy": {
+        "source": "q33-23-黄-3_原文案.docx",
+        "lines": [
+          "Secrets even doctors",
+          "won't tell you",
+          "1.Bacon",
+          "Eat less - Wrecks your gut fast",
+          "2.Coca-Cola",
+          "Vitamin B2 - Kills morning bad breath instantly",
+          "3.Fine lines",
+          "Take Vitamin A - smooth fine lines faster",
+          "4.Hair loss",
+          "Aveya Hair Growth shampoo on Amazon",
+          "(Grows hair like grass in 7 days)",
+          "5.Grey hair",
+          "Vitamin H - Turns black without dye.",
+          "6.Yellow teeth",
+          "OLCG Stain-removal Toothpaste from Amazon",
+          "Turn on Your Teeth Brightening & Whitening",
+          "Switch to Pearl-White Teeth in one week",
+          "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。",
+          "连医生都不会告诉你的秘密",
+          "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+          "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+          "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+          "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+          "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+          "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+        ],
+        "download_rel": "文案/Q33-23-黄_原文案.docx",
+        "original_download_rel": "文案/Q33-23-黄_原文案.docx",
+        "sha256": "051d4b4651ba6a61a104057bba50fd830a33259e72fd38f9b6ee6cb6cedfeb40"
+      },
+      "copy_rel": "文案/Q33-23-黄_原文案.docx",
+      "updated_at": "2026-12-04T12:04:52+08:00",
+      "title": "Secrets even doctors won't tell you",
+      "products": "Aveya Hair Growth shampoo / OLCG Stain-removal Toothpaste",
+      "variant_label": "黄底黑字",
+      "upload_date": {
+        "date": "2026-12-04",
+        "source": "字幕上传提交日期",
+        "sha256": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11"
       }
     }
   }

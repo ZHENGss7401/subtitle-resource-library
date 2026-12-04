@@ -1,5 +1,5 @@
 {
-  "built": "2026-11-30",
+  "built": "2026-12-04",
   "root": "字幕资源库 / INDEX.json",
   "rows": [
     {
@@ -20472,6 +20472,420 @@
       "sha": "d3319815cbc144210c1aa4a1fa66b4cccbbd50075ca9a81b876f41414b1e0ada",
       "textHash": "5656931a4f603437363fc76e1f1c26a872aaae8266945b86860281f54e596637",
       "addedAt": "2026-11-30"
+    },
+    {
+      "id": "Q33-23·01",
+      "code": "Q33-23",
+      "topic": "培根与肠道",
+      "groupId": "T228",
+      "kind": "生活小tips",
+      "text": "1.Bacon\nEat less - Wrecks your gut fast",
+      "zh": "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+      "zhDisplay": "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-白-2_原文案.docx",
+      "line": "3–4",
+      "zhLine": "20–20",
+      "note": "原图编号为培根；原文称其很快影响肠道。",
+      "preview": "定版/版本/Q33-23/预览-faed75fb1b55.png",
+      "layer": "定版/版本/Q33-23/956378b9c711.png",
+      "sha": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "textHash": "de55d0cb9fb2e1fe3066f807d873f207dca40ac6384deecf07f87a0bd875da61",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23·02",
+      "code": "Q33-23",
+      "topic": "口臭与维生素B2",
+      "groupId": "T215",
+      "kind": "生活小tips",
+      "text": "2.Coca-Cola\nVitamin B2 - Kills morning bad breath instantly",
+      "zh": "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+      "zhDisplay": "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-白-2_原文案.docx",
+      "line": "5–6",
+      "zhLine": "21–21",
+      "note": "原图编号为可口可乐，下一行是维生素 B2；按原样保留。",
+      "preview": "定版/版本/Q33-23/预览-faed75fb1b55.png",
+      "layer": "定版/版本/Q33-23/956378b9c711.png",
+      "sha": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "textHash": "86e8602d2a8bd69ebef16eda693d49777cd989dbcedab056fcceefe9f913a062",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23·03",
+      "code": "Q33-23",
+      "topic": "细纹与维生素A",
+      "groupId": "T227",
+      "kind": "生活小tips",
+      "text": "3.Fine lines\nTake Vitamin A - smooth fine lines faster",
+      "zh": "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+      "zhDisplay": "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-白-2_原文案.docx",
+      "line": "7–8",
+      "zhLine": "22–22",
+      "note": "",
+      "preview": "定版/版本/Q33-23/预览-faed75fb1b55.png",
+      "layer": "定版/版本/Q33-23/956378b9c711.png",
+      "sha": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "textHash": "1cc5fb55512c67bd929ebb9c9365daac5181dcfa57d6c266f7452b92aeb6fdcc",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23·04",
+      "code": "Q33-23",
+      "topic": "脱发与生发洗发水",
+      "groupId": "T174",
+      "kind": "产品植入",
+      "text": "4.Hair loss\nAveya Hair Growth shampoo on Amazon\n(Grows hair like grass in 7 days)",
+      "zh": "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+      "zhDisplay": "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-白-2_原文案.docx",
+      "line": "9–11",
+      "zhLine": "23–23",
+      "note": "",
+      "preview": "定版/版本/Q33-23/预览-faed75fb1b55.png",
+      "layer": "定版/版本/Q33-23/956378b9c711.png",
+      "sha": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "textHash": "9ba14077567f0ef3f080419e111efce7c84b9a765ef6e6654df9a3568d294661",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23·05",
+      "code": "Q33-23",
+      "topic": "白发与维生素H",
+      "groupId": "T213",
+      "kind": "生活小tips",
+      "text": "5.Grey hair\nVitamin H - Turns black without dye.",
+      "zh": "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+      "zhDisplay": "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-白-2_原文案.docx",
+      "line": "12–13",
+      "zhLine": "24–24",
+      "note": "",
+      "preview": "定版/版本/Q33-23/预览-faed75fb1b55.png",
+      "layer": "定版/版本/Q33-23/956378b9c711.png",
+      "sha": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "textHash": "1163289416f2e97a95ed3d711021f91ab1b7c91d81edcf3e1f8c8756c3149e07",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23·06",
+      "code": "Q33-23",
+      "topic": "OLCG去污牙膏",
+      "groupId": "T166",
+      "kind": "产品植入",
+      "text": "6.Yellow teeth\nOLCG Stain-removal Toothpaste from Amazon\nTurn on Your Teeth Brightening & Whitening\nSwitch to Pearl-White Teeth in one week",
+      "zh": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。",
+      "zhDisplay": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-白-2_原文案.docx",
+      "line": "14–17",
+      "zhLine": "25–25",
+      "note": "",
+      "preview": "定版/版本/Q33-23/预览-faed75fb1b55.png",
+      "layer": "定版/版本/Q33-23/956378b9c711.png",
+      "sha": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "textHash": "9ea1c82e5d46fb598e16d7bca7798dd4b3284d856f7cf54482c89d71290742c9",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黑·01",
+      "code": "Q33-23-黑",
+      "topic": "培根与肠道",
+      "groupId": "T228",
+      "kind": "生活小tips",
+      "text": "1.Bacon\nEat less - Wrecks your gut fast",
+      "zh": "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+      "zhDisplay": "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-黑-2_原文案.docx",
+      "line": "3–4",
+      "zhLine": "20–20",
+      "note": "原图编号为培根；原文称其很快影响肠道。",
+      "preview": "定版/版本/Q33-23-黑/预览-252766de5821.png",
+      "layer": "定版/版本/Q33-23-黑/99cc9a13c650.png",
+      "sha": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "textHash": "de55d0cb9fb2e1fe3066f807d873f207dca40ac6384deecf07f87a0bd875da61",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黑·02",
+      "code": "Q33-23-黑",
+      "topic": "口臭与维生素B2",
+      "groupId": "T215",
+      "kind": "生活小tips",
+      "text": "2.Coca-Cola\nVitamin B2 - Kills morning bad breath instantly",
+      "zh": "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+      "zhDisplay": "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-黑-2_原文案.docx",
+      "line": "5–6",
+      "zhLine": "21–21",
+      "note": "原图编号为可口可乐，下一行是维生素 B2；按原样保留。",
+      "preview": "定版/版本/Q33-23-黑/预览-252766de5821.png",
+      "layer": "定版/版本/Q33-23-黑/99cc9a13c650.png",
+      "sha": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "textHash": "86e8602d2a8bd69ebef16eda693d49777cd989dbcedab056fcceefe9f913a062",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黑·03",
+      "code": "Q33-23-黑",
+      "topic": "细纹与维生素A",
+      "groupId": "T227",
+      "kind": "生活小tips",
+      "text": "3.Fine lines\nTake Vitamin A - smooth fine lines faster",
+      "zh": "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+      "zhDisplay": "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-黑-2_原文案.docx",
+      "line": "7–8",
+      "zhLine": "22–22",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黑/预览-252766de5821.png",
+      "layer": "定版/版本/Q33-23-黑/99cc9a13c650.png",
+      "sha": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "textHash": "1cc5fb55512c67bd929ebb9c9365daac5181dcfa57d6c266f7452b92aeb6fdcc",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黑·04",
+      "code": "Q33-23-黑",
+      "topic": "脱发与生发洗发水",
+      "groupId": "T174",
+      "kind": "产品植入",
+      "text": "4.Hair loss\nAveya Hair Growth shampoo on Amazon\n(Grows hair like grass in 7 days)",
+      "zh": "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+      "zhDisplay": "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-黑-2_原文案.docx",
+      "line": "9–11",
+      "zhLine": "23–23",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黑/预览-252766de5821.png",
+      "layer": "定版/版本/Q33-23-黑/99cc9a13c650.png",
+      "sha": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "textHash": "9ba14077567f0ef3f080419e111efce7c84b9a765ef6e6654df9a3568d294661",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黑·05",
+      "code": "Q33-23-黑",
+      "topic": "白发与维生素H",
+      "groupId": "T213",
+      "kind": "生活小tips",
+      "text": "5.Grey hair\nVitamin H - Turns black without dye.",
+      "zh": "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+      "zhDisplay": "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-黑-2_原文案.docx",
+      "line": "12–13",
+      "zhLine": "24–24",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黑/预览-252766de5821.png",
+      "layer": "定版/版本/Q33-23-黑/99cc9a13c650.png",
+      "sha": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "textHash": "1163289416f2e97a95ed3d711021f91ab1b7c91d81edcf3e1f8c8756c3149e07",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黑·06",
+      "code": "Q33-23-黑",
+      "topic": "OLCG去污牙膏",
+      "groupId": "T166",
+      "kind": "产品植入",
+      "text": "6.Yellow teeth\nOLCG Stain-removal Toothpaste from Amazon\nTurn on Your Teeth Brightening & Whitening\nSwitch to Pearl-White Teeth in one week",
+      "zh": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。",
+      "zhDisplay": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "Q33-23-黑-2_原文案.docx",
+      "line": "14–17",
+      "zhLine": "25–25",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黑/预览-252766de5821.png",
+      "layer": "定版/版本/Q33-23-黑/99cc9a13c650.png",
+      "sha": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "textHash": "9ea1c82e5d46fb598e16d7bca7798dd4b3284d856f7cf54482c89d71290742c9",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黄·01",
+      "code": "Q33-23-黄",
+      "topic": "培根与肠道",
+      "groupId": "T228",
+      "kind": "生活小tips",
+      "text": "1.Bacon\nEat less - Wrecks your gut fast",
+      "zh": "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+      "zhDisplay": "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "q33-23-黄-3_原文案.docx",
+      "line": "3–4",
+      "zhLine": "20–20",
+      "note": "原图编号为培根；原文称其很快影响肠道。",
+      "preview": "定版/版本/Q33-23-黄/预览-1b5a877b3ced.png",
+      "layer": "定版/版本/Q33-23-黄/49e984074014.png",
+      "sha": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "textHash": "de55d0cb9fb2e1fe3066f807d873f207dca40ac6384deecf07f87a0bd875da61",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黄·02",
+      "code": "Q33-23-黄",
+      "topic": "口臭与维生素B2",
+      "groupId": "T215",
+      "kind": "生活小tips",
+      "text": "2.Coca-Cola\nVitamin B2 - Kills morning bad breath instantly",
+      "zh": "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+      "zhDisplay": "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "q33-23-黄-3_原文案.docx",
+      "line": "5–6",
+      "zhLine": "21–21",
+      "note": "原图编号为可口可乐，下一行是维生素 B2；按原样保留。",
+      "preview": "定版/版本/Q33-23-黄/预览-1b5a877b3ced.png",
+      "layer": "定版/版本/Q33-23-黄/49e984074014.png",
+      "sha": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "textHash": "86e8602d2a8bd69ebef16eda693d49777cd989dbcedab056fcceefe9f913a062",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黄·03",
+      "code": "Q33-23-黄",
+      "topic": "细纹与维生素A",
+      "groupId": "T227",
+      "kind": "生活小tips",
+      "text": "3.Fine lines\nTake Vitamin A - smooth fine lines faster",
+      "zh": "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+      "zhDisplay": "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "q33-23-黄-3_原文案.docx",
+      "line": "7–8",
+      "zhLine": "22–22",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黄/预览-1b5a877b3ced.png",
+      "layer": "定版/版本/Q33-23-黄/49e984074014.png",
+      "sha": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "textHash": "1cc5fb55512c67bd929ebb9c9365daac5181dcfa57d6c266f7452b92aeb6fdcc",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黄·04",
+      "code": "Q33-23-黄",
+      "topic": "脱发与生发洗发水",
+      "groupId": "T174",
+      "kind": "产品植入",
+      "text": "4.Hair loss\nAveya Hair Growth shampoo on Amazon\n(Grows hair like grass in 7 days)",
+      "zh": "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+      "zhDisplay": "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "q33-23-黄-3_原文案.docx",
+      "line": "9–11",
+      "zhLine": "23–23",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黄/预览-1b5a877b3ced.png",
+      "layer": "定版/版本/Q33-23-黄/49e984074014.png",
+      "sha": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "textHash": "9ba14077567f0ef3f080419e111efce7c84b9a765ef6e6654df9a3568d294661",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黄·05",
+      "code": "Q33-23-黄",
+      "topic": "白发与维生素H",
+      "groupId": "T213",
+      "kind": "生活小tips",
+      "text": "5.Grey hair\nVitamin H - Turns black without dye.",
+      "zh": "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+      "zhDisplay": "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "q33-23-黄-3_原文案.docx",
+      "line": "12–13",
+      "zhLine": "24–24",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黄/预览-1b5a877b3ced.png",
+      "layer": "定版/版本/Q33-23-黄/49e984074014.png",
+      "sha": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "textHash": "1163289416f2e97a95ed3d711021f91ab1b7c91d81edcf3e1f8c8756c3149e07",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "Q33-23-黄·06",
+      "code": "Q33-23-黄",
+      "topic": "OLCG去污牙膏",
+      "groupId": "T166",
+      "kind": "产品植入",
+      "text": "6.Yellow teeth\nOLCG Stain-removal Toothpaste from Amazon\nTurn on Your Teeth Brightening & Whitening\nSwitch to Pearl-White Teeth in one week",
+      "zh": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。",
+      "zhDisplay": "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。",
+      "zhOrigin": "新增翻译（按本次图片外文；保留原文宣称，不代表医学认可）",
+      "title": "Secrets even doctors\nwon't tell you",
+      "zhTitle": "连医生都不会告诉你的秘密",
+      "sourceType": "文案原文",
+      "source": "q33-23-黄-3_原文案.docx",
+      "line": "14–17",
+      "zhLine": "25–25",
+      "note": "",
+      "preview": "定版/版本/Q33-23-黄/预览-1b5a877b3ced.png",
+      "layer": "定版/版本/Q33-23-黄/49e984074014.png",
+      "sha": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "textHash": "9ea1c82e5d46fb598e16d7bca7798dd4b3284d856f7cf54482c89d71290742c9",
+      "addedAt": "2026-12-04"
     }
   ],
   "groups": [
@@ -22457,7 +22871,7 @@
     {
       "id": "T166",
       "name": "OLCG去污牙膏",
-      "count": 13,
+      "count": 16,
       "forms": 5,
       "versions": [
         "A195-3",
@@ -22469,7 +22883,10 @@
         "Q33-22-黄-最新版",
         "Q33-22-黑",
         "Q33-20-2",
-        "Q33-20-2-黑"
+        "Q33-20-2-黑",
+        "Q33-23",
+        "Q33-23-黑",
+        "Q33-23-黄"
       ]
     },
     {
@@ -22538,7 +22955,7 @@
     {
       "id": "T174",
       "name": "脱发与生发洗发水",
-      "count": 37,
+      "count": 40,
       "forms": 14,
       "versions": [
         "Q33-客厅养鱼",
@@ -22575,7 +22992,10 @@
         "Q33-22-黑",
         "q33-17-2-黄",
         "Q33-20-2",
-        "Q33-20-2-黑"
+        "Q33-20-2-黑",
+        "Q33-23",
+        "Q33-23-黑",
+        "Q33-23-黄"
       ]
     },
     {
@@ -22972,7 +23392,7 @@
     {
       "id": "T213",
       "name": "白发与维生素H",
-      "count": 18,
+      "count": 21,
       "forms": 7,
       "versions": [
         "Q33-17-3",
@@ -22990,7 +23410,10 @@
         "Q33-21-黑",
         "q33-20-黄-新",
         "Q33-20-2",
-        "Q33-20-2-黑"
+        "Q33-20-2-黑",
+        "Q33-23",
+        "Q33-23-黑",
+        "Q33-23-黄"
       ]
     },
     {
@@ -23005,13 +23428,16 @@
     {
       "id": "T215",
       "name": "口臭与维生素B2",
-      "count": 4,
+      "count": 7,
       "forms": 2,
       "versions": [
         "Q33-18-1",
         "Q33-21-常规",
         "Q33-21-黄",
-        "Q33-21-黑"
+        "Q33-21-黑",
+        "Q33-23",
+        "Q33-23-黑",
+        "Q33-23-黄"
       ]
     },
     {
@@ -23134,13 +23560,27 @@
     {
       "id": "T227",
       "name": "细纹与维生素A",
-      "count": 4,
+      "count": 7,
       "forms": 1,
       "versions": [
         "Q33-21-黄",
         "Q33-22",
         "Q33-22-黄-最新版",
-        "Q33-22-黑"
+        "Q33-22-黑",
+        "Q33-23",
+        "Q33-23-黑",
+        "Q33-23-黄"
+      ]
+    },
+    {
+      "id": "T228",
+      "name": "培根与肠道",
+      "count": 3,
+      "forms": 1,
+      "versions": [
+        "Q33-23",
+        "Q33-23-黑",
+        "Q33-23-黄"
       ]
     }
   ],
@@ -28315,6 +28755,132 @@
       "aliases": [],
       "sourceBuilt": "2026-11-30",
       "contextLineNumbers": []
+    },
+    {
+      "code": "Q33-23",
+      "count": 6,
+      "title": "Secrets even doctors\nwon't tell you",
+      "copySource": "Q33-23-白-2_原文案.docx",
+      "lines": [
+        "Secrets even doctors",
+        "won't tell you",
+        "1.Bacon",
+        "Eat less - Wrecks your gut fast",
+        "2.Coca-Cola",
+        "Vitamin B2 - Kills morning bad breath instantly",
+        "3.Fine lines",
+        "Take Vitamin A - smooth fine lines faster",
+        "4.Hair loss",
+        "Aveya Hair Growth shampoo on Amazon",
+        "(Grows hair like grass in 7 days)",
+        "5.Grey hair",
+        "Vitamin H - Turns black without dye.",
+        "6.Yellow teeth",
+        "OLCG Stain-removal Toothpaste from Amazon",
+        "Turn on Your Teeth Brightening & Whitening",
+        "Switch to Pearl-White Teeth in one week",
+        "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。",
+        "连医生都不会告诉你的秘密",
+        "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+        "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+        "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+        "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+        "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+        "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+      ],
+      "layer": "定版/版本/Q33-23/956378b9c711.png",
+      "preview": "定版/版本/Q33-23/预览-faed75fb1b55.png",
+      "sha": "956378b9c711f7599b600239e9634a76a765cf3d237bfffd928267a2f551c671",
+      "previewSha": "faed75fb1b55789250d87873c1a3dd0b79d5522d2916dcfde648e041af5c1af4",
+      "aliases": [],
+      "sourceBuilt": "2026-12-04",
+      "contextLineNumbers": [
+        18
+      ]
+    },
+    {
+      "code": "Q33-23-黑",
+      "count": 6,
+      "title": "Secrets even doctors\nwon't tell you",
+      "copySource": "Q33-23-黑-2_原文案.docx",
+      "lines": [
+        "Secrets even doctors",
+        "won't tell you",
+        "1.Bacon",
+        "Eat less - Wrecks your gut fast",
+        "2.Coca-Cola",
+        "Vitamin B2 - Kills morning bad breath instantly",
+        "3.Fine lines",
+        "Take Vitamin A - smooth fine lines faster",
+        "4.Hair loss",
+        "Aveya Hair Growth shampoo on Amazon",
+        "(Grows hair like grass in 7 days)",
+        "5.Grey hair",
+        "Vitamin H - Turns black without dye.",
+        "6.Yellow teeth",
+        "OLCG Stain-removal Toothpaste from Amazon",
+        "Turn on Your Teeth Brightening & Whitening",
+        "Switch to Pearl-White Teeth in one week",
+        "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。",
+        "连医生都不会告诉你的秘密",
+        "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+        "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+        "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+        "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+        "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+        "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+      ],
+      "layer": "定版/版本/Q33-23-黑/99cc9a13c650.png",
+      "preview": "定版/版本/Q33-23-黑/预览-252766de5821.png",
+      "sha": "99cc9a13c65096bce537810631f5b91e103075353c49bb038d56a163156ca98a",
+      "previewSha": "252766de5821bf45523ddf14cdf0d39f95c7a3b2501a2c53c1bc566b1f852f3e",
+      "aliases": [],
+      "sourceBuilt": "2026-12-04",
+      "contextLineNumbers": [
+        18
+      ]
+    },
+    {
+      "code": "Q33-23-黄",
+      "count": 6,
+      "title": "Secrets even doctors\nwon't tell you",
+      "copySource": "q33-23-黄-3_原文案.docx",
+      "lines": [
+        "Secrets even doctors",
+        "won't tell you",
+        "1.Bacon",
+        "Eat less - Wrecks your gut fast",
+        "2.Coca-Cola",
+        "Vitamin B2 - Kills morning bad breath instantly",
+        "3.Fine lines",
+        "Take Vitamin A - smooth fine lines faster",
+        "4.Hair loss",
+        "Aveya Hair Growth shampoo on Amazon",
+        "(Grows hair like grass in 7 days)",
+        "5.Grey hair",
+        "Vitamin H - Turns black without dye.",
+        "6.Yellow teeth",
+        "OLCG Stain-removal Toothpaste from Amazon",
+        "Turn on Your Teeth Brightening & Whitening",
+        "Switch to Pearl-White Teeth in one week",
+        "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。",
+        "连医生都不会告诉你的秘密",
+        "1. 培根：原文称，少吃培根——它很快会伤害肠道。",
+        "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。",
+        "3. 细纹：原文称，维生素 A 能更快抚平细纹。",
+        "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。",
+        "5. 白发：原文称，维生素 H 能让白发不用染就变黑。",
+        "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+      ],
+      "layer": "定版/版本/Q33-23-黄/49e984074014.png",
+      "preview": "定版/版本/Q33-23-黄/预览-1b5a877b3ced.png",
+      "sha": "49e984074014fdb0920756e50d80e6041ebbac43ea241ce0bad57732487f7a11",
+      "previewSha": "1b5a877b3cedc4694b2ec212c92eb44b70b93a9f1f6d4744187084da70fcdab0",
+      "aliases": [],
+      "sourceBuilt": "2026-12-04",
+      "contextLineNumbers": [
+        18
+      ]
     }
   ],
   "coverage": [
@@ -46641,6 +47207,456 @@
       25,
       "标题/说明/来源中文",
       "6. 黄牙：亚马逊上的 OLCG 去渍牙膏；原文称，可提亮、美白牙齿，一周内让牙齿白如珍珠。"
+    ],
+    [
+      "Q33-23",
+      1,
+      "标题/说明/来源中文",
+      "Secrets even doctors"
+    ],
+    [
+      "Q33-23",
+      2,
+      "标题/说明/来源中文",
+      "won't tell you"
+    ],
+    [
+      "Q33-23",
+      3,
+      "小tips原文",
+      "1.Bacon"
+    ],
+    [
+      "Q33-23",
+      4,
+      "小tips原文",
+      "Eat less - Wrecks your gut fast"
+    ],
+    [
+      "Q33-23",
+      5,
+      "小tips原文",
+      "2.Coca-Cola"
+    ],
+    [
+      "Q33-23",
+      6,
+      "小tips原文",
+      "Vitamin B2 - Kills morning bad breath instantly"
+    ],
+    [
+      "Q33-23",
+      7,
+      "小tips原文",
+      "3.Fine lines"
+    ],
+    [
+      "Q33-23",
+      8,
+      "小tips原文",
+      "Take Vitamin A - smooth fine lines faster"
+    ],
+    [
+      "Q33-23",
+      9,
+      "小tips原文",
+      "4.Hair loss"
+    ],
+    [
+      "Q33-23",
+      10,
+      "小tips原文",
+      "Aveya Hair Growth shampoo on Amazon"
+    ],
+    [
+      "Q33-23",
+      11,
+      "小tips原文",
+      "(Grows hair like grass in 7 days)"
+    ],
+    [
+      "Q33-23",
+      12,
+      "小tips原文",
+      "5.Grey hair"
+    ],
+    [
+      "Q33-23",
+      13,
+      "小tips原文",
+      "Vitamin H - Turns black without dye."
+    ],
+    [
+      "Q33-23",
+      14,
+      "小tips原文",
+      "6.Yellow teeth"
+    ],
+    [
+      "Q33-23",
+      15,
+      "小tips原文",
+      "OLCG Stain-removal Toothpaste from Amazon"
+    ],
+    [
+      "Q33-23",
+      16,
+      "小tips原文",
+      "Turn on Your Teeth Brightening & Whitening"
+    ],
+    [
+      "Q33-23",
+      17,
+      "小tips原文",
+      "Switch to Pearl-White Teeth in one week"
+    ],
+    [
+      "Q33-23",
+      18,
+      "标题/说明/来源中文",
+      "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。"
+    ],
+    [
+      "Q33-23",
+      19,
+      "标题/说明/来源中文",
+      "连医生都不会告诉你的秘密"
+    ],
+    [
+      "Q33-23",
+      20,
+      "标题/说明/来源中文",
+      "1. 培根：原文称，少吃培根——它很快会伤害肠道。"
+    ],
+    [
+      "Q33-23",
+      21,
+      "标题/说明/来源中文",
+      "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。"
+    ],
+    [
+      "Q33-23",
+      22,
+      "标题/说明/来源中文",
+      "3. 细纹：原文称，维生素 A 能更快抚平细纹。"
+    ],
+    [
+      "Q33-23",
+      23,
+      "标题/说明/来源中文",
+      "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。"
+    ],
+    [
+      "Q33-23",
+      24,
+      "标题/说明/来源中文",
+      "5. 白发：原文称，维生素 H 能让白发不用染就变黑。"
+    ],
+    [
+      "Q33-23",
+      25,
+      "标题/说明/来源中文",
+      "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+    ],
+    [
+      "Q33-23-黑",
+      1,
+      "标题/说明/来源中文",
+      "Secrets even doctors"
+    ],
+    [
+      "Q33-23-黑",
+      2,
+      "标题/说明/来源中文",
+      "won't tell you"
+    ],
+    [
+      "Q33-23-黑",
+      3,
+      "小tips原文",
+      "1.Bacon"
+    ],
+    [
+      "Q33-23-黑",
+      4,
+      "小tips原文",
+      "Eat less - Wrecks your gut fast"
+    ],
+    [
+      "Q33-23-黑",
+      5,
+      "小tips原文",
+      "2.Coca-Cola"
+    ],
+    [
+      "Q33-23-黑",
+      6,
+      "小tips原文",
+      "Vitamin B2 - Kills morning bad breath instantly"
+    ],
+    [
+      "Q33-23-黑",
+      7,
+      "小tips原文",
+      "3.Fine lines"
+    ],
+    [
+      "Q33-23-黑",
+      8,
+      "小tips原文",
+      "Take Vitamin A - smooth fine lines faster"
+    ],
+    [
+      "Q33-23-黑",
+      9,
+      "小tips原文",
+      "4.Hair loss"
+    ],
+    [
+      "Q33-23-黑",
+      10,
+      "小tips原文",
+      "Aveya Hair Growth shampoo on Amazon"
+    ],
+    [
+      "Q33-23-黑",
+      11,
+      "小tips原文",
+      "(Grows hair like grass in 7 days)"
+    ],
+    [
+      "Q33-23-黑",
+      12,
+      "小tips原文",
+      "5.Grey hair"
+    ],
+    [
+      "Q33-23-黑",
+      13,
+      "小tips原文",
+      "Vitamin H - Turns black without dye."
+    ],
+    [
+      "Q33-23-黑",
+      14,
+      "小tips原文",
+      "6.Yellow teeth"
+    ],
+    [
+      "Q33-23-黑",
+      15,
+      "小tips原文",
+      "OLCG Stain-removal Toothpaste from Amazon"
+    ],
+    [
+      "Q33-23-黑",
+      16,
+      "小tips原文",
+      "Turn on Your Teeth Brightening & Whitening"
+    ],
+    [
+      "Q33-23-黑",
+      17,
+      "小tips原文",
+      "Switch to Pearl-White Teeth in one week"
+    ],
+    [
+      "Q33-23-黑",
+      18,
+      "标题/说明/来源中文",
+      "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。"
+    ],
+    [
+      "Q33-23-黑",
+      19,
+      "标题/说明/来源中文",
+      "连医生都不会告诉你的秘密"
+    ],
+    [
+      "Q33-23-黑",
+      20,
+      "标题/说明/来源中文",
+      "1. 培根：原文称，少吃培根——它很快会伤害肠道。"
+    ],
+    [
+      "Q33-23-黑",
+      21,
+      "标题/说明/来源中文",
+      "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。"
+    ],
+    [
+      "Q33-23-黑",
+      22,
+      "标题/说明/来源中文",
+      "3. 细纹：原文称，维生素 A 能更快抚平细纹。"
+    ],
+    [
+      "Q33-23-黑",
+      23,
+      "标题/说明/来源中文",
+      "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。"
+    ],
+    [
+      "Q33-23-黑",
+      24,
+      "标题/说明/来源中文",
+      "5. 白发：原文称，维生素 H 能让白发不用染就变黑。"
+    ],
+    [
+      "Q33-23-黑",
+      25,
+      "标题/说明/来源中文",
+      "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
+    ],
+    [
+      "Q33-23-黄",
+      1,
+      "标题/说明/来源中文",
+      "Secrets even doctors"
+    ],
+    [
+      "Q33-23-黄",
+      2,
+      "标题/说明/来源中文",
+      "won't tell you"
+    ],
+    [
+      "Q33-23-黄",
+      3,
+      "小tips原文",
+      "1.Bacon"
+    ],
+    [
+      "Q33-23-黄",
+      4,
+      "小tips原文",
+      "Eat less - Wrecks your gut fast"
+    ],
+    [
+      "Q33-23-黄",
+      5,
+      "小tips原文",
+      "2.Coca-Cola"
+    ],
+    [
+      "Q33-23-黄",
+      6,
+      "小tips原文",
+      "Vitamin B2 - Kills morning bad breath instantly"
+    ],
+    [
+      "Q33-23-黄",
+      7,
+      "小tips原文",
+      "3.Fine lines"
+    ],
+    [
+      "Q33-23-黄",
+      8,
+      "小tips原文",
+      "Take Vitamin A - smooth fine lines faster"
+    ],
+    [
+      "Q33-23-黄",
+      9,
+      "小tips原文",
+      "4.Hair loss"
+    ],
+    [
+      "Q33-23-黄",
+      10,
+      "小tips原文",
+      "Aveya Hair Growth shampoo on Amazon"
+    ],
+    [
+      "Q33-23-黄",
+      11,
+      "小tips原文",
+      "(Grows hair like grass in 7 days)"
+    ],
+    [
+      "Q33-23-黄",
+      12,
+      "小tips原文",
+      "5.Grey hair"
+    ],
+    [
+      "Q33-23-黄",
+      13,
+      "小tips原文",
+      "Vitamin H - Turns black without dye."
+    ],
+    [
+      "Q33-23-黄",
+      14,
+      "小tips原文",
+      "6.Yellow teeth"
+    ],
+    [
+      "Q33-23-黄",
+      15,
+      "小tips原文",
+      "OLCG Stain-removal Toothpaste from Amazon"
+    ],
+    [
+      "Q33-23-黄",
+      16,
+      "小tips原文",
+      "Turn on Your Teeth Brightening & Whitening"
+    ],
+    [
+      "Q33-23-黄",
+      17,
+      "小tips原文",
+      "Switch to Pearl-White Teeth in one week"
+    ],
+    [
+      "Q33-23-黄",
+      18,
+      "标题/说明/来源中文",
+      "中文译文：按图片外文补译，仅记录原文说法，不代表医学或功效认可。"
+    ],
+    [
+      "Q33-23-黄",
+      19,
+      "标题/说明/来源中文",
+      "连医生都不会告诉你的秘密"
+    ],
+    [
+      "Q33-23-黄",
+      20,
+      "标题/说明/来源中文",
+      "1. 培根：原文称，少吃培根——它很快会伤害肠道。"
+    ],
+    [
+      "Q33-23-黄",
+      21,
+      "标题/说明/来源中文",
+      "2. 可口可乐：原文称，维生素 B2 能立刻消除晨起口臭。"
+    ],
+    [
+      "Q33-23-黄",
+      22,
+      "标题/说明/来源中文",
+      "3. 细纹：原文称，维生素 A 能更快抚平细纹。"
+    ],
+    [
+      "Q33-23-黄",
+      23,
+      "标题/说明/来源中文",
+      "4. 脱发：亚马逊上的 Aveya 生发洗发水。原文称，7 天内头发就能像草一样长。"
+    ],
+    [
+      "Q33-23-黄",
+      24,
+      "标题/说明/来源中文",
+      "5. 白发：原文称，维生素 H 能让白发不用染就变黑。"
+    ],
+    [
+      "Q33-23-黄",
+      25,
+      "标题/说明/来源中文",
+      "6. 黄牙：亚马逊上的 OLCG 去渍牙膏。原文称，能提亮、美白牙齿，一周就能让牙齿白如珍珠。"
     ]
   ],
   "retired": {
@@ -46649,42 +47665,42 @@
       "date": "2026-10-14"
     }
   },
-  "indexSha": "299fbe52c3c4f4cb601562ac2f9a53fc93cd1d70b4cc67e7b93a8710968f808a",
+  "indexSha": "a06a0056c33d8726fe09c61beeacc85d65109b3aacb4cc94c0a56e4e3b93c8f8",
   "latestBatch": {
-    "date": "2026-11-30",
+    "date": "2026-12-04",
     "versions": [
-      "q33-17-2-黄",
-      "Q33-20-2",
-      "Q33-20-2-黑"
+      "Q33-23",
+      "Q33-23-黑",
+      "Q33-23-黄"
     ],
     "records": 18,
     "recordIds": [
-      "q33-17-2-黄·01",
-      "q33-17-2-黄·02",
-      "q33-17-2-黄·03",
-      "q33-17-2-黄·04",
-      "q33-17-2-黄·05",
-      "q33-17-2-黄·06",
-      "Q33-20-2·01",
-      "Q33-20-2·02",
-      "Q33-20-2·03",
-      "Q33-20-2·04",
-      "Q33-20-2·05",
-      "Q33-20-2·06",
-      "Q33-20-2-黑·01",
-      "Q33-20-2-黑·02",
-      "Q33-20-2-黑·03",
-      "Q33-20-2-黑·04",
-      "Q33-20-2-黑·05",
-      "Q33-20-2-黑·06"
+      "Q33-23·01",
+      "Q33-23·02",
+      "Q33-23·03",
+      "Q33-23·04",
+      "Q33-23·05",
+      "Q33-23·06",
+      "Q33-23-黑·01",
+      "Q33-23-黑·02",
+      "Q33-23-黑·03",
+      "Q33-23-黑·04",
+      "Q33-23-黑·05",
+      "Q33-23-黑·06",
+      "Q33-23-黄·01",
+      "Q33-23-黄·02",
+      "Q33-23-黄·03",
+      "Q33-23-黄·04",
+      "Q33-23-黄·05",
+      "Q33-23-黄·06"
     ]
   },
   "alignment": {
-    "subtitleVersions": 128,
-    "coveredVersions": 124,
+    "subtitleVersions": 131,
+    "coveredVersions": 127,
     "missingVersions": [],
     "sourceIndex": "字幕资源库 / INDEX.json",
-    "sourceIndexSha256": "299fbe52c3c4f4cb601562ac2f9a53fc93cd1d70b4cc67e7b93a8710968f808a",
-    "checkedAt": "2026-11-30"
+    "sourceIndexSha256": "a06a0056c33d8726fe09c61beeacc85d65109b3aacb4cc94c0a56e4e3b93c8f8",
+    "checkedAt": "2026-12-04"
   }
 }
