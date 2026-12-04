@@ -1,0 +1,71 @@
+{
+  "code": "Q33-23-6-1",
+  "pkg_code": "Q33-23-6",
+  "aliases": [],
+  "dates": [
+    "12.04"
+  ],
+  "src_packages": [
+    "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.04\\01-q33俱乐部\\q33-23-6-30"
+  ],
+  "src_file": "V:\\每日新版\\6月份\\6.6\\465-6.6-黄培莹-货架好物西语-❌ 姑娘们……这些绝对避免在 Dollar Tree 买的东西！！真希望有人能早点告诉我……😭💔（olcg果冻霜+aveya棉片）-美工佳臻--二组-80\\素材\\2. 半成品包\\12.04\\01-q33俱乐部\\q33-23-6-30\\字幕夹（待agent入库）\\q33-23-6-1.png",
+  "definitive": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-6-1.png",
+  "definitive_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-6-1.png",
+  "layer_rel": "定版/Q33-23-6-1.png",
+  "preview_rel": "定版/Q33-23-6-1_成品预览.png",
+  "preview_abs": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\0. 字幕资源库\\定版\\Q33-23-6-1_成品预览.png",
+  "preview_kind": "实际成品首帧",
+  "preview_from": "Y:\\足贴视频素材\\BOREAC淋巴滴剂\\1. 成品入口\\12.04\\Q33俱乐部\\Q33-23-6-12.04-英文-郑惠跃-郑惠跃-（连医生都不会告诉你的秘密）-Aveya洗发水+OLCG去污牙膏-郑雅斯-30\\素材-G-ze6-013.mp4",
+  "preview_frame_seconds": 2,
+  "preview_source_note": "对应版实际成品第2秒截帧",
+  "sha256": "f2d4ae97324b02e7b4466aef80851e95f7b087c82df1869ee800bf7ddfebcbb3",
+  "preview_sha256": "e237f60b40b7ca4dd6b73fedb8fd3e83e9b7902dba65d84239925aeaa8a16198",
+  "size": [
+    937,
+    1678
+  ],
+  "preview_size": [
+    720,
+    1280
+  ],
+  "basis": "用户授权本次入库上线；原始文件逐字节保留",
+  "confidence": "已证实",
+  "contested": false,
+  "discarded": [],
+  "author": "郑惠跃",
+  "copywriter": "郑惠跃",
+  "author_status": "confirmed",
+  "author_confirmed_at": "2026-12-04T12:19:50+08:00",
+  "author_source": "m10905：新版，分配30条、先出成品后入库，作者郑惠跃",
+  "copy": {
+    "source": "Q33-23-6-1_图片可见原文.txt",
+    "lines": [
+      "Secrets even doctors",
+      "won't tell you",
+      "1.Bacon",
+      "Eat less - Wrecks your gut fast",
+      "2.Coca-Cola",
+      "Vitamin B2 - Kills morning bad breath instantly",
+      "3.Snoring",
+      "Vitamin C -Quiet all night long",
+      "4.Hair loss",
+      "Aveya Hair Growth shampoo on Amazon (Grows hair like grass in 7 days)",
+      "5.Grey hair",
+      "Vitamin H-Turns black without dye.",
+      "6.Yellow teeth",
+      "OLCG Toothpaste from Amazon Turn on Your Teeth Brightening & Whitening in one week"
+    ],
+    "download_rel": "文案/Q33-23-6-1_原文案.txt",
+    "original_download_rel": "文案/Q33-23-6-1_原文案.txt",
+    "sha256": "70a632528b49a036e90e2fb38591e947ef671c7d56cd35f2f49c95e2f6002325"
+  },
+  "copy_rel": "文案/Q33-23-6-1_原文案.txt",
+  "updated_at": "2026-12-04T12:19:50+08:00",
+  "title": "Secrets even doctors won't tell you",
+  "products": "Aveya洗发水+OLCG去污牙膏",
+  "upload_date": {
+    "date": "2026-12-04",
+    "source": "字幕上传提交日期",
+    "sha256": "f2d4ae97324b02e7b4466aef80851e95f7b087c82df1869ee800bf7ddfebcbb3"
+  }
+}
